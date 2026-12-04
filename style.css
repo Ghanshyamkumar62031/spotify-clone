@@ -1,7 +1,10 @@
 *{
-    margin: 0px;
-    padding: 0px;
+    margin: 20px;
+    padding: 10px;
 }
 .cm{
     background-color: aqua;
+}
+.head{
+    color: greenyellow;
 }
